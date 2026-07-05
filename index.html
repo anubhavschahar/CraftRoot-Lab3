@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CraftRoots is an artisan experience booking platform where travelers become makers and artisans become hosts.">
+  <title>CraftRoots | Artisan Experience Booking Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="CraftRoots home">
+        <span class="brand-mark" aria-hidden="true">CR</span>
+        <span class="brand-text">CraftRoots</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#personas">Users</a>
+        <a href="#journey">Journey</a>
+        <a href="#impact">Impact</a>
+        <a href="leads.html">Book</a>
+        <a href="customers.html">Lead Pipeline</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Authentic craft experiences across India</p>
+          <h1>Where travelers become makers, and artisans become hosts.</h1>
+          <p class="hero-text">
+            CraftRoots turns India's traditional craft workshops into verified, bookable, hands-on travel experiences.
+          </p>
+          <div class="hero-actions" aria-label="Hero actions">
+            <a class="btn btn-primary" href="leads.html">Book a workshop</a>
+            <a class="btn btn-secondary" href="#solution">How it works</a>
+          </div>
+          <dl class="hero-stats" aria-label="CraftRoots concept highlights">
+            <div>
+              <dt>64L+</dt>
+              <dd>Indian artisans</dd>
+            </div>
+            <div>
+              <dt>2–4 hr</dt>
+              <dd>Hands-on sessions</dd>
+            </div>
+            <div>
+              <dt>2–3×</dt>
+              <dd>More artisan earning potential</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="booking-card" aria-label="Booking preview card">
+          <div class="card-header">
+            <span class="pill">Featured experience</span>
+            <span class="rating" aria-label="Rating 4.8 out of 5">★ 4.8</span>
+          </div>
+          <h2>Block Printing in Jaipur</h2>
+          <p>Carve your own block, print your own fabric, and leave with a souvenir you made yourself.</p>
+          <div class="mini-details">
+            <span>3 hours</span>
+            <span>Beginner friendly</span>
+            <span>Verified artisan</span>
+          </div>
+          <div class="price-row">
+            <span>From ₹1,800/session</span>
+            <a href="#journey" aria-label="View the traveler journey">View journey</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">The problem</p>
+          <h2>India has craft depth, traveler demand, and still no simple booking layer.</h2>
+        </div>
+        <div class="text-stack">
+          <p>
+            A traveler can easily book a hotel, cab, fort tour, or food walk. But when they want to sit with a real artisan and learn pottery, block printing, weaving, embroidery, or painting, the search becomes scattered and uncertain.
+          </p>
+          <p>
+            At the same time, skilled artisans often depend on middlemen and product sales, even though their time, teaching, and cultural knowledge can create a higher-value experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="solution">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">The solution</p>
+          <h2>A verified artisan experience marketplace.</h2>
+          <p>
+            CraftRoots connects travelers directly with artisans through discovery, trust, booking, payment, guidance, workshop participation, reviews, and loyalty.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="icon" aria-hidden="true">01</span>
+            <h3>Discover</h3>
+            <p>Search craft workshops by location, craft type, duration, group size, price, and skill level.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon" aria-hidden="true">02</span>
+            <h3>Trust</h3>
+            <p>View artisan profiles with real photos, craft background, reviews, verification, and a trust score.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon" aria-hidden="true">03</span>
+            <h3>Book</h3>
+            <p>Select a date, pay securely through UPI or cards, and receive session guidance before arriving.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon" aria-hidden="true">04</span>
+            <h3>Create</h3>
+            <p>Join a structured 2–4 hour workshop and leave with a handmade souvenir created by you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experiences">
+      <div class="container">
+        <div class="section-heading compact">
+          <p class="eyebrow">Experience discovery</p>
+          <h2>Bookable craft sessions, not passive sightseeing.</h2>
+        </div>
+
+        <div class="filters" aria-label="Experience category filters">
+          <button class="filter-chip active" type="button" data-filter="all">All</button>
+          <button class="filter-chip" type="button" data-filter="rajasthan">Rajasthan</button>
+          <button class="filter-chip" type="button" data-filter="family">Family friendly</button>
+          <button class="filter-chip" type="button" data-filter="beginner">Beginner</button>
+        </div>
+
+        <div class="experience-grid" id="experienceGrid">
+          <article class="experience-card" data-category="rajasthan beginner family">
+            <div class="craft-art craft-art-1" aria-hidden="true"></div>
+            <div class="experience-body">
+              <p class="location">Jaipur · Rajasthan</p>
+              <h3>Hand Block Printing</h3>
+              <p>Learn motifs, carve a block, print fabric, and understand the story behind the pattern.</p>
+              <div class="card-meta"><span>3 hrs</span><span>₹1,800</span><span>Beginner</span></div>
+            </div>
+          </article>
+          <article class="experience-card" data-category="beginner family">
+            <div class="craft-art craft-art-2" aria-hidden="true"></div>
+            <div class="experience-body">
+              <p class="location">Khurja · Uttar Pradesh</p>
+              <h3>Pottery on the Wheel</h3>
+              <p>Shape clay, learn glazing basics, and experience a real working pottery studio.</p>
+              <div class="card-meta"><span>2.5 hrs</span><span>₹1,500</span><span>Family</span></div>
+            </div>
+          </article>
+          <article class="experience-card" data-category="family">
+            <div class="craft-art craft-art-3" aria-hidden="true"></div>
+            <div class="experience-body">
+              <p class="location">Kutch · Gujarat</p>
+              <h3>Embroidery Story Session</h3>
+              <p>Sit with an artisan host and learn stitches connected to family, identity, and tradition.</p>
+              <div class="card-meta"><span>4 hrs</span><span>₹2,200</span><span>Hosted</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="personas">
+      <div class="container">
+        <div class="section-heading compact">
+          <p class="eyebrow">Who it serves</p>
+          <h2>Designed for travelers and artisans together.</h2>
+        </div>
+
+        <div class="persona-grid">
+          <article class="persona-card">
+            <span class="persona-avatar" aria-hidden="true">P</span>
+            <h3>Priya Sharma</h3>
+            <p class="persona-role">Urban weekend explorer · Bangalore</p>
+            <p>Wants authentic weekend activities, verified hosts, and content-worthy experiences without last-minute research stress.</p>
+          </article>
+          <article class="persona-card">
+            <span class="persona-avatar" aria-hidden="true">R</span>
+            <h3>Ramesh Patel</h3>
+            <p class="persona-role">Artisan host · Gujarat</p>
+            <p>Wants fair income, direct traveler access, reviews, recognition, and less dependency on middlemen.</p>
+          </article>
+          <article class="persona-card">
+            <span class="persona-avatar" aria-hidden="true">A</span>
+            <h3>Ananya Reddy</h3>
+            <p class="persona-role">Family trip planner · Hyderabad</p>
+            <p>Needs safe, age-inclusive craft sessions with clear information on comfort, hygiene, and accessibility.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading compact">
+          <p class="eyebrow">Customer journey</p>
+          <h2>From discovery to advocacy.</h2>
+        </div>
+
+        <ol class="journey-list" aria-label="CraftRoots journey stages">
+          <li><span>Awareness</span><p>Discovers CraftRoots on Instagram, Google, friends, or travel blogs.</p></li>
+          <li><span>Consideration</span><p>Compares profiles, reviews, craft types, price, schedule, and safety signals.</p></li>
+          <li><span>Decision</span><p>Books a session, pays securely, and receives a pre-session guide.</p></li>
+          <li><span>Workshop</span><p>Creates a real craft piece with the artisan inside a working studio.</p></li>
+          <li><span>Advocacy</span><p>Shares the experience, gives reviews, refers friends, and returns for new crafts.</p></li>
+        </ol>
+      </div>
+    </section>
+
+
+    <section class="section section-muted" id="lead-capture">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Live booking flow</p>
+          <h2>Turn landing-page visitors into routed CraftRoots leads.</h2>
+        </div>
+        <div class="text-stack">
+          <p>
+            Use the booking form to submit a traveler inquiry directly into the CraftRoots n8n automation workflow.
+            The response is then shown on the lead pipeline page as visible proof of routing.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="leads.html">Submit a lead</a>
+            <a class="btn btn-secondary" href="customers.html">View pipeline</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="impact">
+      <div class="container lab-grid">
+        <div>
+          <p class="eyebrow light">Why CraftRoots matters</p>
+          <h2>From passive tourism to participatory heritage.</h2>
+          <p>
+            CraftRoots gives travelers something deeper than sightseeing: the chance to make, learn, and carry home a story. For artisans, it creates a direct income channel where their skill, time, and teaching are valued.
+          </p>
+        </div>
+        <div class="proof-card">
+          <h3>Platform impact</h3>
+          <ul class="checklist">
+            <li><input type="checkbox" id="check1"><label for="check1">Verified artisan hosts become discoverable</label></li>
+            <li><input type="checkbox" id="check2"><label for="check2">Travelers book real hands-on workshops</label></li>
+            <li><input type="checkbox" id="check3"><label for="check3">Artisans earn beyond product sales</label></li>
+            <li><input type="checkbox" id="check4"><label for="check4">Craft traditions become part of modern travel</label></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home" aria-label="CraftRoots home">
+          <span class="brand-mark" aria-hidden="true">CR</span>
+          <span class="brand-text">CraftRoots</span>
+        </a>
+        <p>The souvenir you made yourself is the only one you never leave behind.</p>
+      </div>
+      <div>
+        <p class="footer-title">For travelers. For artisans.</p>
+        <p>Book real craft sessions. Build direct cultural connections.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

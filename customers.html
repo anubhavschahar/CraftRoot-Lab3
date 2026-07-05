@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CraftRoots visible lead pipeline for submitted customer requests.">
+  <title>Lead Pipeline | CraftRoots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="CraftRoots home">
+        <span class="brand-mark" aria-hidden="true">CR</span>
+        <span class="brand-text">CraftRoots</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#experiences">Experiences</a>
+        <a href="leads.html">Book</a>
+        <a href="customers.html">Lead Pipeline</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section lead-hero">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Visible customer pipeline</p>
+          <h1 class="page-title">Every submitted lead becomes a trackable request.</h1>
+          <p class="hero-text">This page shows the local demo pipeline after a CraftRoots booking request is submitted and routed by the n8n workflow.</p>
+        </div>
+        <div class="proof-card light-card stats-panel">
+          <div><span id="totalLeads">0</span><small>Total leads</small></div>
+          <div><span id="highPriority">0</span><small>High priority</small></div>
+          <div><span id="enterpriseLeads">0</span><small>Enterprise leads</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted compact-top">
+      <div class="container">
+        <div class="pipeline-toolbar">
+          <div>
+            <p class="eyebrow">Pipeline view</p>
+            <h2>Customer and routing details</h2>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="leads.html">Add new lead</a>
+            <button class="btn btn-secondary" type="button" id="seedDemo">Load demo pipeline</button>
+            <button class="btn btn-secondary" type="button" id="clearPipeline">Clear</button>
+          </div>
+        </div>
+        <div id="pipelineGrid" class="pipeline-grid"></div>
+        <div id="emptyPipeline" class="empty-state">
+          <h3>No leads yet</h3>
+          <p>Go to the booking form and send a lead to n8n. The routed result will appear here.</p>
+          <a class="btn btn-primary" href="leads.html">Submit a lead</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html" aria-label="CraftRoots home">
+          <span class="brand-mark" aria-hidden="true">CR</span>
+          <span class="brand-text">CraftRoots</span>
+        </a>
+        <p>The souvenir you made yourself is the only one you never leave behind.</p>
+      </div>
+      <div><p class="footer-title">Visible proof for revenue automation.</p></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="lead-demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a CraftRoots workshop and send the lead into the automation workflow.">
+  <title>Book a Workshop | CraftRoots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="CraftRoots home">
+        <span class="brand-mark" aria-hidden="true">CR</span>
+        <span class="brand-text">CraftRoots</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#experiences">Experiences</a>
+        <a href="leads.html">Book</a>
+        <a href="customers.html">Lead Pipeline</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section lead-hero">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">CraftRoots booking request</p>
+          <h1 class="page-title">Find your next hands-on craft experience.</h1>
+          <p class="hero-text">Submit a traveler inquiry. The request is sent to the CraftRoots n8n workflow, routed by business logic, and saved into the visible lead pipeline.</p>
+          <div class="mini-details lead-badges">
+            <span>Live form</span>
+            <span>n8n routing</span>
+            <span>Visible pipeline</span>
+          </div>
+        </div>
+        <div class="proof-card light-card">
+          <h3>Demo flow</h3>
+          <ol class="compact-steps">
+            <li>Fill or load a sample lead.</li>
+            <li>Send it to the n8n webhook.</li>
+            <li>View route, score and team assignment.</li>
+            <li>Open Lead Pipeline for visible proof.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted compact-top">
+      <div class="container form-grid">
+        <form class="lead-form" id="leadForm">
+          <div class="form-header">
+            <p class="eyebrow">Lead capture form</p>
+            <h2>Traveler details</h2>
+          </div>
+
+          <label>n8n webhook URL
+            <input id="webhookUrl" name="webhookUrl" type="url" value="https://anubhav-sunny.app.n8n.cloud/webhook/craftroots-traveler-lead" required>
+          </label>
+          <p class="form-help">Use the Production URL after activating the workflow. For test mode, replace <strong>/webhook/</strong> with <strong>/webhook-test/</strong> and click Execute workflow in n8n before submitting.</p>
+
+          <div class="two-col">
+            <label>Name
+              <input name="name" type="text" value="Priya Sharma" required>
+            </label>
+            <label>Email
+              <input name="email" type="email" value="priya@example.com" required>
+            </label>
+          </div>
+
+          <div class="two-col">
+            <label>Phone
+              <input name="phone" type="tel" value="9876543210" required>
+            </label>
+            <label>Current city
+              <input name="city" type="text" value="Bangalore" required>
+            </label>
+          </div>
+
+          <div class="two-col">
+            <label>Destination
+              <input name="destination" type="text" value="Jaipur" required>
+            </label>
+            <label>Craft interest
+              <input name="craft_interest" type="text" value="Block Printing" required>
+            </label>
+          </div>
+
+          <div class="three-col">
+            <label>Preferred date
+              <input name="preferred_date" type="date" value="2026-07-20">
+            </label>
+            <label>Group size
+              <input name="group_size" type="number" min="1" value="2" required>
+            </label>
+            <label>Budget/person
+              <input name="budget" type="number" min="0" value="2500" required>
+            </label>
+          </div>
+
+          <label>Message
+            <textarea name="message" rows="4" required>I want a beginner friendly workshop this weekend.</textarea>
+          </label>
+
+          <div class="sample-buttons" aria-label="Sample lead buttons">
+            <button type="button" class="btn btn-secondary" data-sample="priya">Load Priya</button>
+            <button type="button" class="btn btn-secondary" data-sample="ananya">Load Ananya</button>
+            <button type="button" class="btn btn-secondary" data-sample="rahul">Load Rahul</button>
+          </div>
+
+          <button class="btn btn-primary full-btn" type="submit">Send lead to n8n</button>
+          <p class="form-help">No real booking is confirmed here. This is a lead request and routing preview.</p>
+        </form>
+
+        <aside class="result-panel" aria-live="polite">
+          <div class="form-header">
+            <p class="eyebrow">Automation response</p>
+            <h2>Routing result</h2>
+          </div>
+          <div id="statusBox" class="status-box waiting">
+            Fill the form and click <strong>Send lead to n8n</strong>.
+          </div>
+          <div id="resultCard" class="result-card hidden"></div>
+          <div class="hero-actions">
+            <a class="btn btn-secondary" href="customers.html">Open lead pipeline</a>
+            <button class="btn btn-secondary" type="button" id="clearLeads">Clear local demo leads</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html" aria-label="CraftRoots home">
+          <span class="brand-mark" aria-hidden="true">CR</span>
+          <span class="brand-text">CraftRoots</span>
+        </a>
+        <p>The souvenir you made yourself is the only one you never leave behind.</p>
+      </div>
+      <div><p class="footer-title">Lead capture → automation → visible pipeline.</p></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="lead-demo.js"></script>
+</body>
+</html>
